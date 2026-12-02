@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai
+docker
+psycopg[binary]
+boto3
+pydantic
